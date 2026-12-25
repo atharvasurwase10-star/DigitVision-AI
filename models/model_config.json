@@ -1,0 +1,24 @@
+{
+    "CNN": {
+        "architecture": "TunableCNN",
+        "conv_layers": 3,
+        "dropout": 0.3,
+        "learning_rate": 0.0005,
+        "test_accuracy": 0.9939,
+        "validation_accuracy": 0.992
+    },
+    "RNN": {
+        "architecture": "TunableRNN",
+        "hidden_size": 256,
+        "num_layers": 2,
+        "dropout": 0.3,
+        "learning_rate": 0.001,
+        "test_accuracy": 0.9884,
+        "validation_accuracy": 0.9878333333333333
+    },
+    "preprocessing": {
+        "image_size": 28,
+        "mean": 0.1307,
+        "std": 0.3081
+    }
+}
