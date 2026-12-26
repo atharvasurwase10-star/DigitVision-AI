@@ -323,8 +323,9 @@ elif page == "Digit Recognition":
                 height=280,
                 drawing_mode="freedraw",
                 update_streamlit=True,
+                return_image_data=True,
                 key="digit_canvas"
-            )
+)
 
             if canvas_result.image_data is not None:
 
